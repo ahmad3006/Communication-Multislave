@@ -1,4 +1,4 @@
-// node.ino  (ESP32) -- set nodeName = "Irfan" or "Sinta"
+// node.ino  (ESP32) -- set nodeName = "Irfan" or "Ratna"
 #include "painlessMesh.h"
 #include <ArduinoJson.h>
 
@@ -8,7 +8,7 @@
 
 painlessMesh  mesh;
 
-String nodeName = "Irfan"; // <-- ganti "Irfan" atau "Sinta"
+String nodeName = "Ratna"; // <-- ganti "Irfan" atau "Ratna"
 
 unsigned long timeOffset = 0; // master_ts - millis()
 
